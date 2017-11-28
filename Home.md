@@ -1,1 +1,1 @@
-Welcome to the weGotIssues wiki!
+Welcome to the Streaker wiki!
