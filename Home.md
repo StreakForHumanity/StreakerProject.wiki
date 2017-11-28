@@ -3,7 +3,7 @@
 
 ## Contents:
 
-### [I. Software Requirement Specification](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification/_edit)
+### [I. Software Requirement Specification](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification/)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**1) Introduction**   
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**2) Use Cases**   
