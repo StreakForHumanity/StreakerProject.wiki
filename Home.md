@@ -1,3 +1,3 @@
 Welcome to the Streaker wiki!
 
-[/images/test.svg]
+[[/images/test.svg]]
