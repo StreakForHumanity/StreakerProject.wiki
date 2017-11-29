@@ -1,1 +1,1 @@
-![Alt Text](/images/Page 1.png)
+![image](/images/Page 1.png)
