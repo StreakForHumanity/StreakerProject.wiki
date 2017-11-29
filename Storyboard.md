@@ -1,26 +1,14 @@
 # Contents:
 
-1. **Account Setup / Main Menu**
-    * Sign-in/Sign-up Page
-    * Create Account Page
-    * Main Menu
+[1. **Account Setup / Main Menu**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#1-account-setup--main-menu)
 
-2. **Character Setup**
-    * Character Creation Menu
-    * Character Customization Menu
+[2. **Character Setup**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#2-character-setup)
 
-3. **Game Play and Mode Selection**
-    * Career Mode
-    * Survival Mode
+[3. **Game Play and Mode Selection**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#3-game-mode-setup-and-gameplay)
 
-4. **Settings and Menus**
-    * Help Menu
-    * Game Settings
-    * Add Music Menu
+[4. **Settings and Menus**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#4-settings-and-menus)
 
-5. **Social**
-    * Leaderboard View
-    * Streaker Friends View
+[5. **Social**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#5-social)
 
 ***
 
