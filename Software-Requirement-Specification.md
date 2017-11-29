@@ -12,7 +12,7 @@
 ***
 
 
-[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) - [5. Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
 
 
 ***
@@ -60,7 +60,7 @@
 ***
 
 
-[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) - [5. Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
 
 
 ***
@@ -120,7 +120,7 @@
 ***
 
 
-[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) - [5. Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
 
 
 ***
