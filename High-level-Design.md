@@ -1,5 +1,9 @@
 # High-level Design
 
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [1. Diagrams](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [2. Architectural Explanation](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#2-architectural-design-explanation)
+***
+
 ## 1. Diagrams
 
 ### UML Class Diagram:
@@ -67,3 +71,6 @@ The MVC Architecture in this case can be designed not to rely on the use of exte
 
 In this case, the MVC accounts for any such possible failures by ensuring that data being accessed by a view or controller still exists in the model, and more directly in the application's local cache. The local cache data is only overwritten at select times during which an application failure would not occur, thus ensuring the safety of the player's account data.
 
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [1. Diagrams](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [2. Architectural Explanation](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#2-architectural-design-explanation)
+***
