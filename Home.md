@@ -1,4 +1,4 @@
-# **Streaker** - The Next Great Escape Game 
+# **Streakers** - The Next Great Escape Game 
 >Welcome to the Streakers Wiki!
 
 ## Contents:
