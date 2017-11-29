@@ -51,3 +51,17 @@
 
 **Controllers:** The bridges between the views and the models. Retrieves data from respective model class, modifies it as necessary, and then returns it to the view component to display.
 
+### Relevant Non-functional Requirements
+
+**1. The game should take less than 1 second to login and validate a player.**
+
+The MVC Architecture is excellent for efficiency in speed, as it shares only the data that is needed between different controllers, views, and models within the system. MVC makes it relatively easy to separate operations across threads, making most operations more efficient, including the login process.
+
+**2. The game should be playable without a permanent internet connection.**
+
+The MVC Architecture in this case can be designed not to rely on the use of external servers for its core functionality. As it stands, updated leaderboard scores and social media functionality would be the only features affected by a loss of internet connection.
+
+**3. The player's account data should not be corrupted in any instance of application failure.**
+
+In this case, the MVC accounts for any such possible failures by ensuring that data being accessed by a view or controller still exists in the model, and more directly in the application's local cache. The local cache data is only overwritten at select times during which an application failure would not occur, thus ensuring the safety of the player's account data.
+
