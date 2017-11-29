@@ -18,5 +18,9 @@
 
 ### [III. High-level Design](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[1) Diagrams](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#1-diagrams)**   
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[2) Architectural Design Overview](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#2-architectural-design-explanation)**   
+
 
 
