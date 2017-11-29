@@ -10,7 +10,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[3) Functional Requirements](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification/#3-functional-requirements)**   
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[4) Non-functional Requirements](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements)**   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[4) Non-functional Requirements](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**[5) Use Case Specifications](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)**   
 
 
 
