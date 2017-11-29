@@ -28,6 +28,8 @@
 **Play Game:**
 [[/diagrams/State Diagram.png]]
 
+**Log-in:**
+
 [[/diagrams/LoginStateDiagram.png]]
 ***
 
