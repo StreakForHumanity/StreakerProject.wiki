@@ -18,7 +18,7 @@
 
 1. As a social gamer, I want an online social community tied to the game so that I can message my friends in the game, check scores, and see others' game highlights.
 
-1. As a user, I want to be able to create multiple characters, so that I can experience several customizations and progress points in the game.
+1. As a user, I want to be able to create multiple characters on a premium account, so that I can experience several customizations and progress points in the game.
 
 1. As a user, I want to be able to interact with the environment/game levels in a meaningful way (i.e. obstacles, terrain features, etc.)
 
