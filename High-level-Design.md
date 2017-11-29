@@ -23,3 +23,7 @@
 [[/diagrams/State Diagram.png]]
 
 [[/diagrams/dummyurl.png]](Eventually Another Diagram)
+
+### UML Deployment Diagram
+
+[[/diagrams/deployment.png]]
