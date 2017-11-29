@@ -42,7 +42,9 @@
 6.1 Successful Condition
 
     The player has completed beginning the game and is now streaking with the character they chose in the world they selected at the level they specified.
-            
+   
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account)         
 ***
 
 ### 5.2.2 Sign Up For Premium Account
