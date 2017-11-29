@@ -1,5 +1,5 @@
 # **Streaker** - The Next Great Escape Game 
-> Available on iOS, Android, Windows, and OSX!
+>Welcome to the Streakers Wiki!
 
 ## Contents:
 
