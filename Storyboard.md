@@ -1,1 +1,1 @@
-[[/images/Page 1.png]]
+[[/images/Page 1.png]](| width=100)
