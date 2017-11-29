@@ -1,1 +1,1 @@
-[[/images/Page 1.png]](| width=100)
+![Alt Text](/images/Page 1.png)
