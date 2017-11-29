@@ -15,7 +15,7 @@
 
 **Payment:**
 
-[[/diagrams/newActPlayer.png]]
+[[/diagrams/finalAct.png]]
 
 **Log-in:**
 
