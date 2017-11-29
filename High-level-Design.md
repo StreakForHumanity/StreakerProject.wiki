@@ -28,8 +28,7 @@
 **Play Game:**
 [[/diagrams/State Diagram.png]]
 
-[[/diagrams/dummyurl.png]](Eventually Another Diagram)
-
+[[/diagrams/LoginStateDiagram.png]]
 ***
 
 ### UML Deployment Diagram
