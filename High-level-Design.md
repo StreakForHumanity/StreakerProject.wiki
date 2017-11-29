@@ -33,6 +33,8 @@
 [[/diagrams/deployment.png]]
 
 ***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [1. Diagrams](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [2. Architectural Explanation](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#2-architectural-design-explanation)
+***
 
 ## 2. Architectural Design Explanation
 
