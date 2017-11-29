@@ -116,6 +116,8 @@
     [SpReq:UA-1] The External Payment Service shall accept only Credit Card. 
 
 ***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
+***
 
 ### 5.2.3 Create Character
 
@@ -194,6 +196,8 @@
     The character avatar is added to the player’s character list.
 
 ***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
+***
 
 ### 5.2.4 Add a friend on StreakerFriends
 
@@ -250,6 +254,8 @@
 
     The player does not successfully add a friend on StreakerFriends, and needs to wait a month before they are able to attempt another friend request to the same player.
 
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
 ***
 
 ### 5.2.5 Upload a profile picture for streaker account
@@ -311,6 +317,8 @@
      The player’s account picture is not changed.
 
 ***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
+***
 
 ### 5.2.6 Create Account
 
@@ -370,6 +378,8 @@
     
     All data provided by the user should be discarded. The application returns to the start screen.
 
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
 ***    
               
 ### 5.2.7 Add Music
