@@ -8,6 +8,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;This specification document will clarify many of the main challenges and restrictions associated with developing a game on a mobile platform, and will detail specific features and user stories related to the Streaker game by providing user stories, functional and nonfunctional requirements, requirement specifications, and use cases with associated diagrams.
 
+
+***
+
+
 ## **2. User Stories**
 
 1. As a user, I want to be able to reset my password by having a link sent to the email I registered my account with.
@@ -45,6 +49,10 @@
 1. As a user, I want there to be an exit so I can win the game in career mode.
 
 1. As a user, I want to be able to upload a profile picture.
+
+
+***
+
 
 ## **3. Functional Requirements**
 
@@ -96,6 +104,20 @@
 
 1. The game should have an API that displays stats for websites and other applications to utilize.
 
+
+***
+
+## **4. Non-functional Requirements
+
+1. The game should take less than 1 second to login and validate a user.
+
+1. The total size of the game, including assets, in memory should not exceed 1000 megabytes.
+
+1. The game login servers should not have a downtime more than one minute in a day.
+
+1. The game should be playable on the iOS, android, Windows, and Mac OS X operating systems.
+
+1. The user’s account data should not be corrupted in any instance of application failure.
 
 
 
