@@ -16,7 +16,7 @@
 
 ### [II. Storyboard](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard)
 
-### [III. High-level Design](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard)
+### [III. High-level Design](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design)
 
 
 
