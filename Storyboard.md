@@ -1,4 +1,6 @@
-# Contents:
+# Storyboard
+
+## Contents:
 
 [1. **Account Setup / Main Menu**](https://github.com/StreakForHumanity/StreakerProject/wiki/Storyboard#1-account-setup--main-menu)
 
