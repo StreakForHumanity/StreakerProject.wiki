@@ -40,9 +40,9 @@
 
 [[/diagrams/MVCOverviewDiagram.png]]
 
-Architectural Overview
+### Architectural Overview
 
-MVC
+**MVC**
 -  Model View Controller 
 
 **Models:** The structure/classes that represent the data that is being accessed
