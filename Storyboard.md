@@ -29,7 +29,7 @@
 
 | Sign-in/Sign-up  | Create Account | Main Menu | 
 | ------------- | ------------- | ------------- |
-| [[/images/Page 1.png \| width = 300px]] | [[/images/Page 8.png \| width = 300px]] | [[/images/Page 2.png \| width = 300px]] |
+| [[/images/Page 1.png \| width = 400px]] | [[/images/Page 8.png \| width = 400px]] | [[/images/Page 2.png \| width = 400px]] |
 
 
 ***
