@@ -10,4 +10,4 @@
 ### UML Activity Diagrams:
 [[/diagrams/newActPlayer.png]]
 
-[[/diagrams/Activity Diagram - Payment.png]] 
+[[/diagrams/Activity Diagram - Log in.png]] 
