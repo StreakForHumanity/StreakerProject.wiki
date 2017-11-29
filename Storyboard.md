@@ -57,7 +57,16 @@
 ***
 
 
-## 5. Settings and Menus
+## 4. Settings and Menus
 | Help Menu  | Settings | Add Music Menu | 
 | ------------- | ------------- | ------------- |
 | [[/images/Page 6.png \| width = 400px]] | [[/images/Page 7.png \| width = 400px]] | [[/images/Page 14.png \| width = 400px]] |
+
+
+***
+
+
+## 5. Social
+| Leaderboard View  | Streaker Friends View | 
+| ------------- | ------------- |
+| [[/images/Page 10.png \| width = 300px]] | [[/images/Page 11.png \| width = 300px]] |
