@@ -10,9 +10,8 @@
     * Character Customization Menu
 
 3. **Game Play and Mode Selection**
-    * Game Mode Selection Menu
-    * Gameplay View (Career Mode)
-    * Gameplay View (Survival Mode)
+    * Career Mode
+    * Survival Mode
 
 4. **Settings and Menus**
     * Help Menu
@@ -63,3 +62,11 @@
 | ------------- | ------------- |
 | [[/images/Page 13.png \| width = 300px]] | [[/images/Page 12.png \| width = 300px]] |
 
+
+***
+
+
+## 5. Settings and Menus
+| Help Menu  | Settings | Add Music Menu | 
+| ------------- | ------------- | ------------- |
+| [[/images/Page 6.png \| width = 400px]] | [[/images/Page 7.png \| width = 400px]] | [[/images/Page 14.png \| width = 400px]] |
