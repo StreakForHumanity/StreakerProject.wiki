@@ -1,1 +1,1 @@
-![Image of Yaktocat](https://github.com/StreakForHumanity/StreakerProject/wiki/images/Page 1.png)
+asdfsdf
