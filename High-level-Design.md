@@ -16,3 +16,10 @@
 **Log-in:**
 
 [[/diagrams/Activity Diagram - Log in.png]] 
+
+### UML State Diagrams: 
+
+**Play Game:**
+[[/diagrams/State Diagram.png]]
+
+[[/diagrams/dummyurl.png]](Eventually Another Diagram)
