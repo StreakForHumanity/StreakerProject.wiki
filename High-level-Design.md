@@ -28,6 +28,8 @@
 
 [[/diagrams/deployment.png]]
 
+***
+
 ## 2. Architectural Design Explanation
 
 ### MVC Overview:
