@@ -23,7 +23,4 @@
     * Leaderboard View
     * Streaker Friends View
 
-
-
-
-[[/images/Page 1.png | width = 200px]]
+[[/images/Page 1.png | width = 200px]] [[/images/Page 2.png | width = 200px]]
