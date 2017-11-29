@@ -107,7 +107,7 @@
 
 ***
 
-## **4. Non-functional Requirements
+## **4. Non-functional Requirements**
 
 1. The game should take less than 1 second to login and validate a user.
 
