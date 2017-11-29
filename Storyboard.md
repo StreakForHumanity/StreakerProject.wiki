@@ -44,16 +44,7 @@
 ***
 
 
-## 3. Game Setup and Mode Selection
-
-| Manage Characters  | Customize Character | 
-| ------------- | ------------- |
-| [[/images/Page 3.png \| width = 300px]] | [[/images/Page 9.png \| width = 300px]] |
-
-
-***
-
-## 4. Game Mode Setup and Gameplay
+## 3. Game Mode Setup and Gameplay
 | Career Mode Selection  | Career Mode Gameplay |
 | ------------- | ------------- |
 | [[/images/Page 4.png \| width = 300px]] | [[/images/Page 5.png \| width = 300px]] |
