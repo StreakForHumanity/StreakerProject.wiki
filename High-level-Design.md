@@ -8,6 +8,11 @@
 ***
 
 ### UML Activity Diagrams:
+
+**Payment:**
+
 [[/diagrams/newActPlayer.png]]
+
+**Log-in:**
 
 [[/diagrams/Activity Diagram - Log in.png]] 
