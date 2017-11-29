@@ -1,1 +1,1 @@
-![image](/images/Page 1.png)
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)
