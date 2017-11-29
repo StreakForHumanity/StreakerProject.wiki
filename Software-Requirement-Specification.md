@@ -12,6 +12,12 @@
 ***
 
 
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
+
+
+***
+
+
 ## **2. User Stories**
 
 1. As a user, I want to be able to reset my password by having a link sent to the email I registered my account with.
@@ -49,6 +55,12 @@
 1. As a user, I want there to be an exit so I can win the game in career mode.
 
 1. As a user, I want to be able to upload a profile picture.
+
+
+***
+
+
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
 
 
 ***
@@ -103,6 +115,12 @@
 1. The game should have custom, user uploaded, profile pictures.
 
 1. The game should have an API that displays stats for websites and other applications to utilize.
+
+
+***
+
+
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [SRS](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification) - [1. Introduction](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#1-introduction) - [2. User Stories](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#2-user-stories) - [3. Functional Req's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#3-functional-requirements) - [4. NFR's](https://github.com/StreakForHumanity/StreakerProject/wiki/Software-Requirement-Specification#4-non-functional-requirements) | [Use Case Specs](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications)
 
 
 ***
