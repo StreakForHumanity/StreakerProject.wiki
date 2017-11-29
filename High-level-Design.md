@@ -71,6 +71,11 @@ The MVC Architecture in this case can be designed not to rely on the use of exte
 
 In this case, the MVC accounts for any such possible failures by ensuring that data being accessed by a view or controller still exists in the model, and more directly in the application's local cache. The local cache data is only overwritten at select times during which an application failure would not occur, thus ensuring the safety of the player's account data.
 
+**4. The game should be playable on the iOS, android, Windows, and Mac OS X operating systems.**
+
+The MVC architecture is extremely common and there are several frameworks supporting it accross multiple platforms, which makes deployment across a spectrum of devices and operating systems significantly less complicated. The MVC Overview, as above, would be retained across all versions of the application, with only slight variations across different languages or environments.
+
+
 ***
 [Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [1. Diagrams](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design) | [2. Architectural Explanation](https://github.com/StreakForHumanity/StreakerProject/wiki/High-level-Design#2-architectural-design-explanation)
 ***
