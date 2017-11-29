@@ -444,4 +444,8 @@
 
 6.2 Unsuccessful Completion
 
-    Player is returned to the settings menu and any changes they made are not saved    
+    Player is returned to the settings menu and any changes they made are not saved
+
+***
+[Home](https://github.com/StreakForHumanity/StreakerProject/wiki) | [Top of Page](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications) | [5.2.1](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#521-start-game) | [5.2.2](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#522-sign-up-for-premium-account) | [5.2.3](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#523-create-character) | [5.2.4](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#524-add-a-friend-on-streakerfriends) | [5.2.5](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#525-upload-a-profile-picture-for-streaker-account) | [5.2.6](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#526-create-account) | [5.2.7](https://github.com/StreakForHumanity/StreakerProject/wiki/Use-Cases-Specifications#527-add-music)         
+***    
