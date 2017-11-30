@@ -7,7 +7,7 @@
 ## 1. Diagrams
 
 ### UML Class Diagram:
-[[/diagrams/ClassUML.png]]
+[[/diagrams/ClassUML.PNG]]
 
 ***
 
